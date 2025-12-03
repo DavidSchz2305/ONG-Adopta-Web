@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="='X-UA-Compatible" content="IE-edge">
+    <title>ONG Adopta</title>
+    <link rel="stylesheet" href="styles.css"> 
+
+</head>
+<body>
+     <header>
+        <div>
+             <span>🐶🐾</span>
+             <span class="logo_text">ONG Adopta</span>
+        </div>
+        <nav>
+             <ul>
+                 <li><a href="#">Inicio</a></li>
+                 <li><a href="#">Proceso de adopcion</a></li>
+                 <li><a href="#">Contacto</a></li>
+             </ul>
+        </nav>
+     </header>
+
+<main>
+     <section>
+             <h1>Animales en adopcion</h1>
+             <form action="#" method="post">
+                 
+                   <div>
+                      <label id="f-especie" name="especie">Especie</label>
+                      <select>
+                             <option value="">Todas</option>
+                             <option value="perro">Perro</option>
+                             <option value="gato">Gato</option>
+                      </select>
+                  </div>
+
+                  <div>
+                      <label id="f-edad" name="edad">Edad</label>
+                      <select>
+                             <option value="">Todas</option>
+                             <option value="joven">Joven</option>
+                             <option value="adulto">Adulto</option>
+                            <option value="adulto">Senior</option>
+                      </select>
+                  </div>
+
+                  <div>
+                      <label id="f-tamaño" name="tamaño">Tamaño</label>
+                      <select>
+                             <option value="">Todas</option>
+                             <option value="pequeño">Pequeño</option>
+                             <option value="mediano">Mediano</option>
+                             <option value="grande">Grande</option>
+                      </select>
+                  </div>
+
+                  <div>
+                      <label for="f-busqueda">Búsqueda</label>
+                      <input type="search" id="f-busqueda" placeholder="Nombre O Palabra Clave">
+                  </div>
+                  <button type="submit">Aplicar filtros</button>
+
+             </form>
+     </section>
+
+    <section>
+    <card>
+        <figure>
+            <img src="img/perro1.jpg" alt="Perra sonriendo">
+        </figure>
+        <div>
+            <h2>Luna</h2>
+            <p>
+                <span class="tag">Perro</span>
+                <span class="tag">Adulto</span>
+                <span class="tag">Grande</span>
+            </p>
+            <p style="color: var(--color-secondary);">Adoptable</p>
+            <p>Perra muy cariñosa y activa. Le gusta mucho jugar y es muy buena con los niños...</p>
+            <a href="#">Ver ficha</a>
+        </div>
+    </card>
+
+    <card>
+        <figure>
+            <img src="img/perro2.jpg" alt="Perro de raza mixta">
+        </figure>
+        <div>
+            <h2>Max</h2> 
+            <p>
+                <span class="tag">Perro</span>
+                <span class="tag">Joven</span> 
+                <span class="tag">Mediano</span> 
+            </p>
+            <p style="color: #FF9800;">Necesita Padrino</p> <p>Max es un cachorro grande, lleno de energía y muy obediente. Ideal para familias activas...</p>
+            <a href="#">Ver ficha</a>
+        </div>
+    </card>
+
+    <card>
+        <figure>
+            <img src="img/gato.jpg" alt="Gato blanco y negro">
+        </figure>
+        <div>
+            <h2>Mishi</h2> 
+            <p>
+                <span class="tag">Gato</span>
+                <span class="tag">Senior</span> 
+                <span class="tag">Pequeño</span>
+            </p>
+            <p style="color: var(--color-primary);">Adoptable</p> 
+            <p>Mishi es una gata tranquila que busca un hogar donde poder descansar. Perfecta para pisos...</p>
+            <a href="#">Ver ficha</a>
+        </div>
+    </card>
+</section>
+</main>
+     <footer>
+             <p>@ 2025 ONG Adopta</p>
+    </footer>
+
+</body>
+</html>
